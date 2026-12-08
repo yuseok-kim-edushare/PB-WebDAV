@@ -47,7 +47,7 @@ PowerBuilder 2019 R3에는 WebDAV 기능이 내장되어 있지 않습니다.
 
 | 패키지 | 용도 |
 |---|---|
-| `System.IO.Pipelines` 11.0.0 | 풀 기반 세그먼트 I/O |
+| `System.IO.Pipelines` 11.0.1 | 풀 기반 세그먼트 I/O |
 | `System.Memory` 4.6.3 | `Span<T>` / `Memory<T>` 백포트 |
 | `System.Buffers` 4.6.1 | `ArrayPool<T>` |
 | `System.Net.Http` (내장) | 모든 WebDAV 동작용 `HttpClient` |

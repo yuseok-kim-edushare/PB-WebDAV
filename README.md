@@ -47,7 +47,7 @@ The project multi-targets `net48` and `net11.0-windows`; both build from the sam
 
 | Package | Purpose |
 |---|---|
-| `System.IO.Pipelines` 11.0.0 | Pool-backed segment I/O |
+| `System.IO.Pipelines` 11.0.1 | Pool-backed segment I/O |
 | `System.Memory` 4.6.3 | `Span<T>` / `Memory<T>` back-port |
 | `System.Buffers` 4.6.1 | `ArrayPool<T>` |
 | `System.Net.Http` (in-box) | `HttpClient` for all WebDAV verbs |

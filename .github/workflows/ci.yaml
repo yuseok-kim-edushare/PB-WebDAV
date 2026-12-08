@@ -61,7 +61,7 @@ jobs:
       run: dotnet build PB-WebDAV.csproj --configuration Release --framework net11.0-windows --no-restore
 
     - name: Test (Release)
-      run: dotnet test PBWebDAV.Tests/PBWebDAV.Tests.csproj --configuration Release --no-restore
+      run: dotnet test --project PBWebDAV.Tests/PBWebDAV.Tests.csproj --configuration Release --no-restore
 
   trigger-auto-merge:
     runs-on: ubuntu-latest
